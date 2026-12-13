@@ -16,6 +16,16 @@ Es una simulación 3D hecha con [Three.js](https://threejs.org) que mezcla un ju
   <img src="docs/img/heroe.jpg" alt="El rover Perseverance a contraluz en una duna marciana" width="100%" />
 </p>
 
+## Mi experiencia y contribución
+
+Este repositorio es un **fork** de [Feloguarin/perseverancia](https://github.com/Feloguarin/perseverancia). La simulación 3D, las mecánicas del rover, la misión de astrobiología, las conexiones a datos e imágenes y el proyecto base fueron creados originalmente por Felipe Guarín y sus colaboradores. Este fork conserva esa atribución y no representa una creación original mía desde cero.
+
+Trabajé en este proyecto como ejercicio práctico asociado a un curso de Platzi sobre desarrollo asistido por inteligencia artificial, donde se exploraron herramientas como Claude Code y la idea de tomar un proyecto existente para reorganizarlo y optimizarlo progresivamente. Para este ejercicio utilicé **OpenCode**: definí objetivos y redacté prompts para que la IA analizara y generara los cambios. Según mi experiencia en este trabajo, no escribí manualmente el código de la refactorización; mi participación estuvo en orientar y orquestar el flujo, revisar la propuesta y dirigir el resultado.
+
+Mi contribución verificable en este fork es una refactorización que organiza `src/` por dominios (`app`, `core`, `world`, `rover`, `mission`, `cameras`, `science`, `data` y `utils`), separa responsabilidades de arranque/renderizado y actualiza las rutas e instrucciones del README. El historial de GitHub muestra esa contribución en un commit propio. No atribuyo a este cambio la autoría de las funciones originales del rover ni de sus integraciones.
+
+Me parece un videojuego muy entretenido y una base con potencial para crecer: la modularización puede facilitar futuras mejoras, que deberán diseñarse, probarse y documentarse por separado.
+
 ## Qué puedes hacer
 
 |  |  |
@@ -158,6 +168,16 @@ Para contribuir:
 **Drive NASA's Perseverance rover across Mars, right in your browser.**
 
 A 3D simulation built with [Three.js](https://threejs.org) that blends a game with real data: the rover moves with the mechanics of the real Perseverance, mission control shows real NASA data, its cameras open real photos Percy took on Mars in the last few days, and you get its real mission: searching for signs of ancient life.
+
+## My experience and contribution
+
+This repository is a **fork** of [Feloguarin/perseverancia](https://github.com/Feloguarin/perseverancia). The original 3D simulation, rover mechanics, astrobiology mission, data and imagery integrations, and base project were created by Felipe Guarín and collaborators. This fork preserves that attribution; it is not an original project built by me from scratch.
+
+I worked on this as a practical exercise associated with a Platzi course on AI-assisted development, which explored tools such as Claude Code and the idea of forking an existing project to reorganize and improve it progressively. For this exercise I used **OpenCode**: I defined goals and wrote prompts for AI to analyze and generate changes. In my account of this work, I did not manually write the refactoring code; my contribution was guiding and orchestrating the workflow, reviewing the proposal, and directing the result.
+
+My verifiable contribution in this fork is a refactor that organizes `src/` by domain (`app`, `core`, `world`, `rover`, `mission`, `cameras`, `science`, `data`, and `utils`), separates startup/rendering responsibilities, and updates paths and README instructions. GitHub history records this work in a commit under my account. I do not claim authorship of the original rover features or integrations.
+
+I find the game genuinely entertaining and see potential for it to grow: the modular structure can make future improvements easier, but those improvements still need to be designed, tested, and documented separately.
 
 ## What you can do
 
